@@ -53,6 +53,8 @@ The gamepad needs a standard layout (Xbox, PlayStation and most Bluetooth contro
 
 **On your own page:** host this folder, for example with GitHub Pages (Settings → Pages → Deploy from a branch → `main`, `/ (root)`). After the first visit the game also works without internet, and it can be installed on a phone or computer as an app.
 
+**Updates:** the hosted game checks `version.json` when it starts. If there is a newer version, it shows a loading screen, downloads it and lists what's new. Saved progress is kept.
+
 Playing with friends always needs an internet connection and a hosted page. It uses the public PeerJS server to connect players.
 
 You need a current version of Chrome, Edge, Safari or Firefox with WebGL 2.
@@ -61,6 +63,7 @@ You need a current version of Chrome, Edge, Safari or Firefox with WebGL 2.
 
 - `index.html`: the whole game
 - `sw.js`: keeps the game available offline
+- `version.json`: the current version number, used for updates
 - `manifest.webmanifest`, `icons/`: app name and icons
 
 ## Credits
