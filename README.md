@@ -13,7 +13,7 @@ Karlı bir gece kardeşin Haru evden çıkar ve ayak izleri avlunun ortasında b
 - Karakter atölyesi: yüz, saç, günlük ya da geleneksel kıyafet, fener
 - Sekiz oyun: Kaplan Uyuyor, Şeker Mührü, Tüy Topu, Halat, Nilüfer Irmağı, Kâğıt Kare, Misket, Kuşak Güreşi
 - Dört ara olay: Fırtına, Gece Pazarı, Bölünen Alev, Gece Nöbeti
-- Seçimlere göre değişen konuşmalar ve iki son
+- Seçimlere göre değişen konuşmalar ve üç son
 
 ## Haklar
 
