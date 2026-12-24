@@ -1,10 +1,12 @@
-<p align="center"><img src="icons/icon-512.png" width="180" alt="Korean Game logo: a red and teal paper lantern in front of a full moon"></p>
+<p align="center"><img src="icons/icon-512.png" width="180" alt="Korean Game logo: a red and teal paper kite in front of a full moon"></p>
 
 # Korean Game
 
 A cinematic 3D story game that runs in the browser. No install, no account, one HTML file.
 
-Three winters ago your brother Haru walked out into the snow and vanished. You spent everything looking for him. On the longest night of the year a letter arrives, and a hundred people in debt wake up on Dalbit Island. The host, Duduri, offers ten games, one wish, and a price: when your lantern goes out, you forget why you came.
+Three winters ago your brother Haru left the family kite shop on a snowy night and never came back. You spent everything looking for him. Then a letter with the same red seal arrives: someone has bought your debt, and Haru once sat at the same table.
+
+You take the last ferry to Dalbit Island with a hundred other debtors. The masked host, Duduri, offers ten days and ten games. The last one left owes nothing and may ask him for one thing. Everyone else signs a contract, puts on a mask and works on the island in silence until the debt is paid. One of those masks is Haru.
 
 The story, characters, places and music were made for this game. It is not connected to any film or TV series.
 
@@ -25,15 +27,16 @@ The story, characters, places and music were made for this game. It is not conne
 
 ## Features
 
-- Story mode with cutscenes, three endings and a secret fourth
-- Character creator: face, hair, clothes and lantern
-- Nights in the dormitory: walk around, make friends, find nine diary pages and a secret room
+- A ten-day story with cutscenes, an evening between every two games, three endings and a secret fourth
+- Character creator: face, hair, clothes and armband
+- Evenings you walk through yourself: talk to people among the bunk beds, repair a radio, build a kite, open the record room, say goodbye on the last night
+- Thirteen notebook pages and a secret room
 - Friendships that change what people tell you, and how you cope when they are gone
-- Save one friend from being eliminated, and pay for it in the games that follow
+- Wooden tokens instead of lives: give one away to help a friend, and start the next game with one less
 - Three dream scenes, and Haru's own chapter from behind the drum
 - Story events between games: a storm, a night market, a stealth night watch
 - Play with friends: one room code, everyone on their own phone with their own character, team rope and quick reactions
-- Four difficulty levels, including Nightmare (one flame, no retries)
+- Four difficulty levels, including Nightmare (one token, no retries)
 - 17 achievements and a share card
 - English, German and Turkish, with optional spoken dialogue that uses your device's voices
 
