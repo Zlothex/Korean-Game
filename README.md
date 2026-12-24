@@ -29,6 +29,7 @@ The story, characters, places and music were made for this game. It is not conne
 
 - A ten-day story with cutscenes, an evening between every two games, three endings and a secret fourth
 - Character creator: face, hair, clothes and armband
+- A ferry full of strangers: walk the deck and introduce yourself. Some turn you down at first, two are old friends
 - Evenings you walk through yourself: talk to people among the bunk beds, repair a radio, build a kite, open the record room, say goodbye on the last night
 - Thirteen notebook pages and a secret room
 - Friendships that change what people tell you, and how you cope when they are gone
